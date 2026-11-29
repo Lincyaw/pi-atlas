@@ -1,0 +1,297 @@
+{
+  "Abhik Roychoudhury": [
+    "SPARTAN / Trustworthy and Secure Software",
+    "可信软件、程序修复、测试和智能体证据",
+    "https://spartan-nus.github.io/agentfuture/"
+  ],
+  "Abhik Roychoudhury / Cristian Cadar": [
+    "AI for Program Reasoning (AI4PR)",
+    "神经符号程序推理、测试与验证",
+    "https://ai4pr.github.io/"
+  ],
+  "Umang Mathur": [
+    "Foundations of Computer Systems (FOCS) Lab",
+    "并发程序语义、Go 测试、硬件语言和验证",
+    "https://focs-lab.comp.nus.edu.sg/"
+  ],
+  "Manuel Rigger": [
+    "Trustworthy Engineering of Software Technologies (TEST) Lab",
+    "数据库测试、软件正确性与可信系统",
+    "https://nus-test.github.io/"
+  ],
+  "David Lo": [
+    "SOAR",
+    "AI4SE、软件分析和工程师参与的自动化",
+    "https://soarsmu.github.io/"
+  ],
+  "Jun Sun": [
+    "System Analysis and Verification (SAV) Group",
+    "模型检查、程序分析及 AI 系统验证",
+    "https://sav-smu.github.io/"
+  ],
+  "Lingxiao Jiang": [
+    "Centre for Research on Intelligent Software Engineering (RISE)",
+    "程序分析、自动测试和程序调试",
+    "https://rise.smu.edu.sg/"
+  ],
+  "Jianying Zhou": [
+    "iTrust",
+    "物联网、工业控制和数字信任的安全研究",
+    "https://www.sutd.edu.sg/itrust/"
+  ],
+  "Shing-Chi Cheung": [
+    "CASTLE Research Group",
+    "软件测试及分析、代码智能体和软件可靠性",
+    "https://castle.cse.ust.hk/"
+  ],
+  "Zuming Jiang": [
+    "ATOMS Lab",
+    "数据库测试、系统正确性与安全",
+    "https://jzuming.github.io/"
+  ],
+  "Chuan Wu": [
+    "NETEXPLO Lab",
+    "云资源调度、分布式机器学习和智能体系统",
+    "https://i.cs.hku.hk/~netexplo/"
+  ],
+  "Bingsheng He": [
+    "NUS Database System Group",
+    "云和并行系统、机器学习基础设施与数据库",
+    "https://www.comp.nus.edu.sg/~dbsystem/"
+  ],
+  "Kian-Lee Tan": [
+    "NUS Database System Group",
+    "数据管理、高性能数据库和分布式处理",
+    "https://www.comp.nus.edu.sg/~dbsystem/"
+  ],
+  "Shinan Liu": [
+    "NAISS Lab",
+    "网络化 AI 系统、基础设施和安全",
+    "https://naisslab.github.io/"
+  ],
+  "Jacky Keung": [
+    "Agentic Software Intelligence (ASI) Lab",
+    "维护、日志分析、测试与修复软件智能体",
+    "https://asi.cs.cityu.edu.hk/"
+  ],
+  "Kai Chen": [
+    "iSING Lab",
+    "云计算系统、调度和 AI 基础设施",
+    "https://ising.cse.ust.hk/"
+  ],
+  "Qingfu Zhang": [
+    "OPTIMA Group",
+    "LLM 算法合成、多目标优化和软件系统升级",
+    "https://optima.cs.cityu.edu.hk/"
+  ],
+  "Hao Chen": [
+    "SmartX Lab",
+    "可信和可解释的医疗 AI 系统",
+    "https://smartx.cse.ust.hk/"
+  ],
+  "John C.S. Lui": [
+    "Advanced Networking and System Research (ANSR) Lab",
+    "网络与分布式系统、系统安全",
+    "https://ansrlab.cse.cuhk.edu.hk/"
+  ],
+  "Arvind Easwaran": [
+    "Cyber-Physical Systems Research Group",
+    "安全关键系统、测试和验证",
+    "https://cps-research-group.github.io/"
+  ],
+  "Pan Hui": [
+    "HKUST–DT Systems and Media Lab (SyMLab)",
+    "沉浸式互联网、AR/VR 和交互软件",
+    "https://symlab.ust.hk/"
+  ],
+  "Song Guo": [
+    "PEI Lab",
+    "边缘智能、分布式系统和物理 AI",
+    "https://hkpeilab.github.io/"
+  ],
+  "Cong Wang": [
+    "Secure Cloud and Intelligent Systems Group",
+    "系统、云与数据安全",
+    "https://cyber.cs.cityu.edu.hk/en/people/index.html"
+  ],
+  "Jiannong Cao": [
+    "Internet and Mobile Computing Lab (IMCL)",
+    "云边协同、分布式系统和物联网",
+    "https://web.comp.polyu.edu.hk/labimcl/"
+  ],
+  "Wook-Shin Han": [
+    "Data Systems Lab",
+    "数据系统、数据库、RAG 与代理系统",
+    "https://dslab.postech.ac.kr/"
+  ],
+  "Hirofumi Tomita": [
+    "RIKEN Computational Climate Science Research Team",
+    "科学计算软件规格、代码生成、验证与优化",
+    "https://www.r-ccs.riken.jp/en/research/labs/ccsrt/"
+  ],
+  "William Dawson": [
+    "Materials Science Application Interface Platform Development Unit",
+    "高性能科学软件组件的生成与工程",
+    "https://www.riken.jp/en/careers/researchers/20261113_1/index.html"
+  ],
+  "Satoshi Matsuoka": [
+    "RIKEN Center for Computational Science (R-CCS)",
+    "高性能计算体系结构和软件生态",
+    "https://www.r-ccs.riken.jp/en/"
+  ],
+  "Marco Canini": [
+    "KAUST SANDS Lab",
+    "分布式系统、可编程网络与 ML 基础设施",
+    "https://sands.kaust.edu.sa/"
+  ],
+  "Shigeru Chiba": [
+    "Computational Software Group",
+    "编程语言、运行时和开发工具",
+    "https://www.csg.ci.i.u-tokyo.ac.jp/"
+  ],
+  "Cristian Cadar": [
+    "Software Reliability Group (SRG)",
+    "软件可靠性、程序分析和符号测试",
+    "https://srg.doc.ic.ac.uk/"
+  ],
+  "Michael Pradel": [
+    "Software Lab",
+    "程序分析、测试与 AI4SE",
+    "https://software-lab.org/"
+  ],
+  "Derek Dreyer": [
+    "MPI-SWS Foundations of Programming Group",
+    "程序语言语义、逻辑与并发验证",
+    "https://www.mpi-sws.org/research/"
+  ],
+  "Joël Ouaknine": [
+    "Max Planck Institute for Software Systems (MPI-SWS)",
+    "验证、自动机和程序行为的数学基础",
+    "https://www.mpi-sws.org/research/"
+  ],
+  "Andreas Zeller": [
+    "CISPA Helmholtz Center for Information Security",
+    "自动测试、程序分析和调试",
+    "https://cispa.de/en/people/c01anze"
+  ],
+  "George Candea": [
+    "Dependable Systems Laboratory (DSLab)",
+    "可靠的软件系统、验证及云基础设施",
+    "https://dslab.epfl.ch/"
+  ],
+  "Martin Odersky": [
+    "Programming Methods Laboratory (LAMP)",
+    "Scala、语言设计、编译和工具",
+    "https://www.epfl.ch/labs/lamp/"
+  ],
+  "Rachid Guerraoui": [
+    "Distributed Computing Laboratory (DCL)",
+    "分布式软件、并发协议、系统可信性",
+    "https://www.epfl.ch/labs/dcl/"
+  ],
+  "Babak Falsafi": [
+    "Parallel Systems Architecture Lab (PARSA)",
+    "数据中心和大规模并行系统",
+    "https://parsa.epfl.ch/"
+  ],
+  "Anastasia Ailamaki": [
+    "DIAS Laboratory",
+    "现代数据系统、硬件适配与性能优化",
+    "https://www.epfl.ch/labs/dias/"
+  ],
+  "Anne-Marie Kermarrec": [
+    "Scalable Computing Systems Laboratory (SaCS)",
+    "分布式计算、数据与学习系统",
+    "https://www.epfl.ch/labs/sacs/"
+  ],
+  "Jean-Pierre Hubaux": [
+    "Laboratory for Data Security (LDS)",
+    "数据系统安全、隐私和可信基础设施",
+    "https://www.epfl.ch/labs/lds/"
+  ],
+  "Torsten Hoefler": [
+    "Scalable Parallel Computing Lab (SPCL)",
+    "分布式计算、软件性能和 AI 基础设施",
+    "https://spcl.inf.ethz.ch/"
+  ],
+  "Timothy Roscoe": [
+    "Systems Group",
+    "操作系统、分布式系统与数据中心基础设施",
+    "https://systems.ethz.ch/"
+  ],
+  "Gustavo Alonso": [
+    "Systems Group",
+    "数据处理系统、软硬件优化及云系统",
+    "https://systems.ethz.ch/"
+  ],
+  "Srdjan Čapkun": [
+    "System Security Group",
+    "可靠安全的计算系统及协议",
+    "https://syssec.ethz.ch/"
+  ],
+  "Peter Müller": [
+    "Programming Methodology Group",
+    "程序规格、自动验证、和并发软件正确性",
+    "https://pm.inf.ethz.ch/"
+  ],
+  "Kaveh Razavi": [
+    "Computer Security Group (COMSEC)",
+    "云和计算基础设施的安全、硬件与系统交界",
+    "https://comsec.ethz.ch/"
+  ],
+  "Lars Birkedal": [
+    "Logic and Semantics Group",
+    "语义、分离逻辑及并发程序验证",
+    "https://logsem.github.io/"
+  ],
+  "Kim Guldstrand Larsen": [
+    "DEIS / UPPAAL",
+    "模型检测、时序系统与软件验证工具",
+    "https://www.uppaal.org/"
+  ],
+  "Alessandro Abate": [
+    "Oxford Automated Verification Group",
+    "概率模型检查、复杂系统安全与验证",
+    "https://www.cs.ox.ac.uk/activities/verification/"
+  ],
+  "Marta Kwiatkowska": [
+    "Oxford Automated Verification Group",
+    "概率验证、模型检查与可靠自主系统",
+    "https://www.cs.ox.ac.uk/activities/verification/"
+  ],
+  "Ian Horrocks": [
+    "Oxford Knowledge Systems Group",
+    "形式逻辑、知识表示与可解释推理",
+    "https://www.cs.ox.ac.uk/isg/"
+  ],
+  "Peter Sewell": [
+    "REMS (Rigorous Engineering for Mainstream Systems)",
+    "编程语言和系统架构语义、工业验证",
+    "https://www.cl.cam.ac.uk/~pes20/rems/"
+  ],
+  "Ana Cavalcanti": [
+    "RoboStar",
+    "机器人软件安全、验证与工程工具",
+    "https://robostar.cs.york.ac.uk/"
+  ],
+  "Jim Woodcock": [
+    "RoboStar",
+    "形式化软件工程和机器人验证",
+    "https://robostar.cs.york.ac.uk/"
+  ],
+  "Michael Fisher": [
+    "Autonomy and Verification (AutVer)",
+    "智能体与自治系统的规格和验证",
+    "https://autver.github.io/"
+  ],
+  "Michael Butler": [
+    "Southampton Electronics and Computer Science",
+    "Event-B、模型驱动设计及验证工具",
+    "https://www.ecs.soton.ac.uk/people/mjb"
+  ],
+  "Philippa Gardner": [
+    "Verified Trustworthy Software Specification (VeTSS)",
+    "模块化程序规格和验证",
+    "https://vetss.org.uk/"
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "Aalborg University": [
+    9.973,
+    57.014,
+    "https://www.en.aau.dk/"
+  ],
+  "Aalto University": [
+    24.827,
+    60.184,
+    "https://www.aalto.fi/en"
+  ],
+  "Aarhus University": [
+    10.202,
+    56.168,
+    "https://international.au.dk/"
+  ],
+  "CISPA": [
+    7.043,
+    49.257,
+    "https://cispa.de/en"
+  ],
+  "CISPA / Saarland University": [
+    7.043,
+    49.257,
+    "https://www.uni-saarland.de/en/home.html",
+    "CISPA 与萨尔大学均在萨尔布吕肯。"
+  ],
+  "CISPA / University of Stuttgart": [
+    7.043,
+    49.257,
+    "https://cispa.de/en",
+    "坐标指 CISPA；斯图加特为另一任职地点。"
+  ],
+  "CUHK": [
+    114.209,
+    22.419,
+    "https://www.cuhk.edu.hk/english/"
+  ],
+  "Chalmers": [
+    11.973,
+    57.689,
+    "https://www.chalmers.se/en/"
+  ],
+  "City St George’s, University of London": [
+    -0.103,
+    51.528,
+    "https://www.citystgeorges.ac.uk/"
+  ],
+  "CityU": [
+    114.192,
+    22.337,
+    "https://www.cityu.edu.hk/"
+  ],
+  "Collège de France / Inria": [
+    2.346,
+    48.849,
+    "https://www.college-de-france.fr/en",
+    "地图标巴黎 Collège de France；Inria 有多地研究中心。"
+  ],
+  "EPFL": [
+    6.566,
+    46.518,
+    "https://www.epfl.ch/en/"
+  ],
+  "ETH Zürich": [
+    8.548,
+    47.377,
+    "https://ethz.ch/en.html"
+  ],
+  "Free University of Bozen-Bolzano": [
+    11.351,
+    46.498,
+    "https://www.unibz.it/en/"
+  ],
+  "Gran Sasso Science Institute": [
+    13.398,
+    42.345,
+    "https://www.gssi.it/"
+  ],
+  "HKU": [
+    114.137,
+    22.284,
+    "https://www.hku.hk/"
+  ],
+  "HKUST": [
+    114.266,
+    22.336,
+    "https://hkust.edu.hk/",
+    "图钉在香港清水湾，不代表「广州待核实」的岗位地址。"
+  ],
+  "ICREA / University of Lleida": [
+    0.619,
+    41.615,
+    "https://www.udl.cat/en/",
+    "按 University of Lleida 任职地标记。"
+  ],
+  "IIT Bombay": [
+    72.916,
+    19.134,
+    "https://www.iitb.ac.in/"
+  ],
+  "IMT School for Advanced Studies Lucca": [
+    10.51,
+    43.843,
+    "https://www.imtlucca.it/en/"
+  ],
+  "ISTA": [
+    16.263,
+    48.31,
+    "https://ista.ac.at/en/home/"
+  ],
+  "Imperial College London": [
+    -0.176,
+    51.498,
+    "https://www.imperial.ac.uk/"
+  ],
+  "Inria / ENS Lyon": [
+    4.833,
+    45.731,
+    "https://www.ens-lyon.fr/en/",
+    "按 ENS Lyon 项目现场标记。"
+  ],
+  "Inria / IRISA": [
+    -1.638,
+    48.115,
+    "https://www.inria.fr/en/inria-centre-rennes-university"
+  ],
+  "KAIST": [
+    127.363,
+    36.372,
+    "https://www.kaist.ac.kr/en/"
+  ],
+  "KTH": [
+    18.073,
+    59.349,
+    "https://www.kth.se/en"
+  ],
+  "King’s College London": [
+    -0.116,
+    51.511,
+    "https://www.kcl.ac.uk/"
+  ],
+  "MPI-SWS": [
+    7.043,
+    49.258,
+    "https://www.mpi-sws.org/",
+    "坐标指萨尔布吕肯；研究所也在凯泽斯劳滕设站。"
+  ],
+  "NTU": [
+    103.683,
+    1.349,
+    "https://www.ntu.edu.sg/"
+  ],
+  "NUS": [
+    103.776,
+    1.296,
+    "https://www.nus.edu.sg/"
+  ],
+  "NUS × Imperial": [
+    103.776,
+    1.296,
+    "https://www.nus.edu.sg/",
+    "合作岗位在新加坡，不是伦敦职位。"
+  ],
+  "Newcastle University": [
+    -1.614,
+    54.98,
+    "https://www.ncl.ac.uk/"
+  ],
+  "POSTECH": [
+    129.326,
+    36.013,
+    "https://www.postech.ac.kr/eng/index.do"
+  ],
+  "PolyU": [
+    114.18,
+    22.305,
+    "https://www.polyu.edu.hk/"
+  ],
+  "Queen Mary University of London": [
+    -0.041,
+    51.524,
+    "https://www.qmul.ac.uk/"
+  ],
+  "RWTH Aachen / University of Twente": [
+    6.078,
+    50.779,
+    "https://www.rwth-aachen.de/?lidx=1",
+    "按主要任职地亚琛标记；另有特温特兼职。"
+  ],
+  "SIT": [
+    103.913,
+    1.407,
+    "https://www.singaporetech.edu.sg/",
+    "地图标 Punggol 主校区。"
+  ],
+  "SMU": [
+    103.849,
+    1.297,
+    "https://www.smu.edu.sg/"
+  ],
+  "SUTD": [
+    103.963,
+    1.342,
+    "https://www.sutd.edu.sg/"
+  ],
+  "TU Delft": [
+    4.375,
+    51.999,
+    "https://www.tudelft.nl/en/"
+  ],
+  "TU Wien / UPF Barcelona": [
+    16.369,
+    48.199,
+    "https://www.tuwien.at/en/",
+    "按主要任职地维也纳标记；另有巴塞罗那任职。"
+  ],
+  "TUM": [
+    11.67,
+    48.263,
+    "https://www.tum.de/en/",
+    "计算机园区位于慕尼黑北面的 Garching。"
+  ],
+  "TUM Heilbronn": [
+    9.216,
+    49.146,
+    "https://chn.tum.de/en/"
+  ],
+  "Technion": [
+    35.022,
+    32.777,
+    "https://www.technion.ac.il/en/"
+  ],
+  "Tel Aviv University": [
+    34.805,
+    32.113,
+    "https://english.tau.ac.il/"
+  ],
+  "Télécom Paris / IP Paris": [
+    2.198,
+    48.713,
+    "https://www.telecom-paris.fr/en/",
+    "按帕莱索校区标记。"
+  ],
+  "UPM / IMDEA Software Institute": [
+    -3.834,
+    40.404,
+    "https://software.imdea.org/",
+    "按马德里 Montegancedo 的 IMDEA Software 标记。"
+  ],
+  "USI / Constructor Institute": [
+    8.958,
+    46.011,
+    "https://www.usi.ch/en",
+    "图钉在卢加诺；个别岗位也可在沙夫豪森。"
+  ],
+  "University College London": [
+    -0.134,
+    51.525,
+    "https://www.ucl.ac.uk/"
+  ],
+  "University of Cambridge": [
+    0.12,
+    52.204,
+    "https://www.cam.ac.uk/"
+  ],
+  "University of Cambridge / University of Oxford": [
+    0.12,
+    52.204,
+    "https://www.cam.ac.uk/",
+    "双城市条目只标剑桥；具体安排看该记录。"
+  ],
+  "University of Duisburg–Essen": [
+    7.005,
+    51.462,
+    "https://www.uni-due.de/en/",
+    "按埃森校区标记。"
+  ],
+  "University of Edinburgh": [
+    -3.187,
+    55.945,
+    "https://www.ed.ac.uk/"
+  ],
+  "University of Glasgow": [
+    -4.288,
+    55.872,
+    "https://www.gla.ac.uk/"
+  ],
+  "University of Gothenburg / Chalmers": [
+    11.939,
+    57.706,
+    "https://www.gu.se/en",
+    "计算机系为联合单位；坐标标 Lindholmen 附近。"
+  ],
+  "University of Limerick / Lero": [
+    -8.573,
+    52.674,
+    "https://www.ul.ie/",
+    "按 Lero 利默里克校区标记。"
+  ],
+  "University of Liverpool": [
+    -2.964,
+    53.406,
+    "https://www.liverpool.ac.uk/"
+  ],
+  "University of Luxembourg": [
+    6.167,
+    49.626,
+    "https://www.uni.lu/en/",
+    "按记录所列基希贝格标记；学校亦有其他校区。"
+  ],
+  "University of Manchester": [
+    -2.233,
+    53.466,
+    "https://www.manchester.ac.uk/"
+  ],
+  "University of Oxford": [
+    -1.254,
+    51.758,
+    "https://www.ox.ac.uk/"
+  ],
+  "University of Sheffield": [
+    -1.487,
+    53.381,
+    "https://www.sheffield.ac.uk/"
+  ],
+  "University of Southampton": [
+    -1.397,
+    50.935,
+    "https://www.southampton.ac.uk/"
+  ],
+  "University of Southern Denmark": [
+    9.536,
+    55.709,
+    "https://www.sdu.dk/en",
+    "该岗位写明 Campus Vejle，不标总校 Odense。"
+  ],
+  "University of York": [
+    -1.052,
+    53.947,
+    "https://www.york.ac.uk/"
+  ],
+  "Université de Rennes / Inria": [
+    -1.637,
+    48.117,
+    "https://www.univ-rennes.fr/en"
+  ],
+  "东京大学": [
+    139.762,
+    35.713,
+    "https://www.u-tokyo.ac.jp/en/"
+  ],
+  "中央研究院": [
+    121.611,
+    25.041,
+    "https://www.sinica.edu.tw/en"
+  ],
+  "产业技术综合研究所（AIST）": [
+    139.774,
+    35.621,
+    "https://www.aist.go.jp/index_en.html",
+    "按东京湾岸站附近标记。"
+  ],
+  "京都大学": [
+    135.78,
+    35.026,
+    "https://www.kyoto-u.ac.jp/en"
+  ],
+  "冈山大学": [
+    133.921,
+    34.689,
+    "https://www.okayama-u.ac.jp/index_e.html"
+  ],
+  "北陆先端科学技术大学院大学": [
+    136.59,
+    36.444,
+    "https://www.jaist.ac.jp/english/"
+  ],
+  "印度科学理工学院（IISc）": [
+    77.566,
+    13.021,
+    "https://iisc.ac.in/"
+  ],
+  "名古屋大学": [
+    136.968,
+    35.154,
+    "https://en.nagoya-u.ac.jp/"
+  ],
+  "奈良先端科学技术大学院大学": [
+    135.733,
+    34.733,
+    "https://www.naist.jp/en/"
+  ],
+  "早稻田大学": [
+    139.722,
+    35.709,
+    "https://www.waseda.jp/top/en"
+  ],
+  "根特大学韩国校区": [
+    126.657,
+    37.379,
+    "https://www.ghent.ac.kr/",
+    "根特大学韩国校区位于仁川松岛，不在比利时。"
+  ],
+  "理化学研究所（RIKEN）": [
+    135.221,
+    34.655,
+    "https://www.riken.jp/en/",
+    "按多数记录标神户 R-CCS；26-1881 广告地点是东京。"
+  ],
+  "理化学研究所（RIKEN）／东京科学大学": [
+    135.221,
+    34.655,
+    "https://www.r-ccs.riken.jp/en/",
+    "按神户 R-CCS 标记；另一任职在东京。"
+  ],
+  "立命馆大学": [
+    135.561,
+    34.81,
+    "https://en.ritsumei.ac.jp/",
+    "按大阪茨木校区标记。"
+  ],
+  "长庚大学": [
+    121.388,
+    25.033,
+    "https://www.cgu.edu.tw/en",
+    "按桃园龟山校区标记。"
+  ],
+  "阳明交通大学": [
+    120.997,
+    24.787,
+    "https://www.nycu.edu.tw/nycu/en/index",
+    "按新竹光复校区标记。"
+  ],
+  "阿卜杜拉国王科技大学（KAUST）": [
+    39.104,
+    22.304,
+    "https://www.kaust.edu.sa/en/"
+  ],
+  "首尔国立大学": [
+    126.952,
+    37.459,
+    "https://en.snu.ac.kr/"
+  ]
+}

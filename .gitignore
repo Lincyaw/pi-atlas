@@ -1,0 +1,4 @@
+.cache/
+inbox/
+__pycache__/
+.playwright-mcp/

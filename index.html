@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PI 地图</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-8 -8 16 16'%3E%3Ccircle r='6.5' fill='none' stroke='%235a72b5' stroke-width='1.5'/%3E%3Ccircle r='3.5' fill='%232f9467'/%3E%3C/svg%3E">
+  <script>
+    try {
+      const theme = localStorage.getItem('pi-theme');
+      document.documentElement.dataset.theme = theme === 'dark' || theme === 'light' ? theme : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch { document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="loop-gradient" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" class="stop-dev"></stop>
+        <stop offset="1" class="stop-ops"></stop>
+      </linearGradient>
+      <radialGradient id="halo-gradient">
+        <stop offset="0" class="stop-halo"></stop>
+        <stop offset="1" class="stop-clear"></stop>
+      </radialGradient>
+    </defs>
+  </svg>
+
+  <main class="app">
+    <div class="map" id="map" role="application"></div>
+
+    <header class="toolbar glass">
+      <div class="brand">
+        <svg viewBox="-15 -15 30 30" class="brand-mark" aria-hidden="true" id="brand-mark"></svg>
+        <span class="brand-name t-wordmark" data-i18n="title"></span>
+      </div>
+      <div class="search pill loop-edge">
+        <span class="icon" data-icon="search"></span>
+        <input id="search" type="search" autocomplete="off" spellcheck="false">
+        <ul class="search-results glass" id="search-results" role="listbox" hidden></ul>
+      </div>
+      <div class="filters" role="group">
+        <div class="topic-filter" id="topic-filter">
+          <button class="pill quiet small-pill topic-trigger" id="topic-trigger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="topic-menu"></button>
+          <div class="topic-menu glass" id="topic-menu" hidden></div>
+        </div>
+        <span class="divider"></span>
+        <button class="chip" id="fellow" type="button" aria-pressed="false"></button>
+      </div>
+      <div class="toolbar-end">
+        <button class="pill quiet small-pill" id="locale" type="button"></button>
+        <button class="icon-button quiet" id="theme" type="button"><span class="icon" data-icon="theme"></span></button>
+      </div>
+    </header>
+
+    <section class="legend glass" id="legend"></section>
+
+    <nav class="views" id="views">
+      <div class="segmented" id="regions" role="group"></div>
+      <div class="zoom">
+        <button class="icon-button" type="button" id="zoom-in"><span class="icon" data-icon="plus"></span></button>
+        <button class="icon-button" type="button" id="zoom-out"><span class="icon" data-icon="minus"></span></button>
+      </div>
+    </nav>
+
+    <aside class="drawer glass" id="drawer" aria-hidden="true">
+      <div class="drawer-body" id="drawer-body"></div>
+    </aside>
+
+    <div class="tooltip glass" id="tooltip" role="tooltip" hidden></div>
+  </main>
+
+  <script src="assets/vendor/d3.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

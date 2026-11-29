@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://pi.local/schema/tables.schema.json",
-  "title": "PI 地图的数据表",
-  "description": "每个顶层属性是 data/ 下的一张表，值是该表的全部记录。x-ref 声明外键，取值必须是所指表中某条记录的 id；x-file 声明文件路径，相对仓库根目录，文件必须存在。",
+  "title": "The tables of PI Atlas",
+  "description": "Each top-level property is a table in data/, holding all of its records. x-ref declares a reference: the value must be the id of a record in the named table. x-file declares a file path relative to the repository root: the file must exist.",
   "type": "object",
   "required": [
     "institutions",
@@ -60,7 +60,7 @@
   },
   "$defs": {
     "Id": {
-      "description": "小写 ASCII 加连字符，发布后不再改动。",
+      "description": "Lower-case ASCII with hyphens; never changed once published.",
       "type": "string",
       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
     },
@@ -73,7 +73,7 @@
       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
     },
     "Text": {
-      "description": "需要翻译的文字。zh、en 至少有一个；mt 列出机器翻译的语言。",
+      "description": "Text that needs translating. At least one of zh and en is present; mt lists the languages that were machine translated.",
       "type": "object",
       "additionalProperties": false,
       "properties": {
@@ -111,7 +111,7 @@
       ]
     },
     "Aliases": {
-      "description": "各种语言的简称和别名，只用于检索。",
+      "description": "Short and alternative names in any language, for search only.",
       "type": "array",
       "items": {
         "type": "string",
@@ -153,12 +153,12 @@
         "parent": {
           "$ref": "#/$defs/Id",
           "x-ref": "institutions",
-          "description": "校区所属的大学，或学院所属的大学联盟。"
+          "description": "The university a campus belongs to, or the university alliance a school belongs to."
         },
         "country": {
           "type": "string",
           "pattern": "^[A-Z]{2}$",
-          "description": "ISO 3166-1 两位代码。"
+          "description": "ISO 3166-1 alpha-2 code."
         },
         "city": {
           "$ref": "#/$defs/Text"
@@ -190,7 +190,7 @@
           "$ref": "#/$defs/Url"
         },
         "qs_cs": {
-          "description": "QS 计算机科学与信息系统学科排名：单一名次写 rank，分段名次写 band。",
+          "description": "QS subject ranking in Computer Science and Information Systems: rank for a single place, band for a range.",
           "type": "object",
           "additionalProperties": false,
           "properties": {
@@ -260,11 +260,11 @@
             "academy",
             "program"
           ],
-          "description": "学会、学院或资助与讲席项目。"
+          "description": "A learned society, an academy, or a funding or chair programme."
         },
         "fellow": {
           "type": "boolean",
-          "description": "头衔本身是否是 Fellow。"
+          "description": "Whether the title itself is a Fellow."
         },
         "tier": {
           "enum": [
@@ -272,7 +272,7 @@
             2,
             3
           ],
-          "description": "3 国家科学院或工程院；2 主要国际学会 Fellow 与跨国、地区性学院；1 其他。"
+          "description": "3: national academy of sciences or engineering; 2: major international society Fellow, or a transnational or regional academy; 1: other."
         }
       }
     },
@@ -320,7 +320,7 @@
             "en": {
               "type": "string",
               "minLength": 1,
-              "description": "拉丁字母写法。"
+              "description": "The name in Latin letters."
             },
             "zh": {
               "type": "string",
@@ -329,7 +329,7 @@
             "native": {
               "type": "string",
               "minLength": 1,
-              "description": "母语写法，例如日文汉字或韩文。"
+              "description": "The name in the person's own script, e.g. Japanese kanji or Korean hangul."
             }
           }
         },
@@ -341,13 +341,13 @@
         },
         "summary": {
           "$ref": "#/$defs/Text",
-          "description": "一两句话的研究简介。"
+          "description": "One or two sentences on the person's research."
         },
         "topics": {
           "$ref": "#/$defs/Topics"
         },
         "institutions": {
-          "description": "任职机构，主要的在前；地图取第一个有坐标的机构。",
+          "description": "Where the person works, the main one first; the map uses the first one with coordinates.",
           "type": "array",
           "items": {
             "$ref": "#/$defs/Id",
@@ -397,7 +397,7 @@
           "properties": {
             "profile": {
               "$ref": "#/$defs/Url",
-              "description": "机构或项目上的个人页面。"
+              "description": "The person's page at an institution or project."
             },
             "homepage": {
               "$ref": "#/$defs/Url"
@@ -411,13 +411,13 @@
           }
         },
         "ids": {
-          "description": "外部数据库中的作者编号，用于补全信息和计算合作关系。",
+          "description": "The person's ids in external databases, used to collect details and compute co-authorship.",
           "type": "object",
           "additionalProperties": false,
           "minProperties": 1,
           "properties": {
             "semantic_scholar": {
-              "description": "Semantic Scholar 的作者编号。同一个人常被拆成几个档案，全部列出，主要的在前。",
+              "description": "Semantic Scholar author ids. One person is often split into several profiles; all are listed, the main one first.",
               "type": "array",
               "items": {
                 "type": "string",
@@ -447,7 +447,7 @@
             },
             "source": {
               "$ref": "#/$defs/Url",
-              "description": "取得照片的页面。"
+              "description": "The page the photo was taken from."
             },
             "credit": {
               "type": "string",
@@ -460,7 +460,7 @@
           }
         },
         "lead": {
-          "description": "导师线索：没有公开岗位时对此人的判断。",
+          "description": "Supervisor lead: the judgement about a person who has no public posting.",
           "type": "object",
           "additionalProperties": false,
           "required": [
@@ -472,7 +472,7 @@
                 "potential",
                 "inactive"
               ],
-              "description": "potential 可主动联系；inactive 已荣休或离任。"
+              "description": "potential: worth contacting; inactive: retired or departed."
             },
             "label": {
               "$ref": "#/$defs/Text"
@@ -564,7 +564,7 @@
         "group": {
           "$ref": "#/$defs/Id",
           "x-ref": "groups",
-          "description": "没有具名 PI 时的招聘单位。"
+          "description": "The hiring unit, when no PI is named."
         },
         "topics": {
           "$ref": "#/$defs/Topics"
@@ -587,7 +587,7 @@
             "tz": {
               "type": "string",
               "pattern": "^[A-Za-z]+/[A-Za-z_]+$",
-              "description": "IANA 时区。"
+              "description": "IANA time zone."
             },
             "kind": {
               "enum": [
@@ -600,26 +600,26 @@
         },
         "deadline_text": {
           "$ref": "#/$defs/Text",
-          "description": "原文没有日期时的说法，例如招满即止。"
+          "description": "The source's wording when it gives no date, e.g. until filled."
         },
         "start_from": {
           "$ref": "#/$defs/Date",
-          "description": "最早入职日期。"
+          "description": "The earliest start date."
         },
         "city": {
           "$ref": "#/$defs/Text",
-          "description": "与机构所在地不同时才写。"
+          "description": "Given only when it differs from the institution's city."
         },
         "location_note": {
           "$ref": "#/$defs/Text"
         },
         "url": {
           "$ref": "#/$defs/Url",
-          "description": "招聘广告或招聘页面。"
+          "description": "The job advertisement or careers page."
         },
         "page": {
           "$ref": "#/$defs/Url",
-          "description": "项目或团队页面。"
+          "description": "The project or team page."
         },
         "note": {
           "$ref": "#/$defs/Text"
@@ -627,7 +627,7 @@
       }
     },
     "Topics": {
-      "description": "研究方向，取自 topics 表。",
+      "description": "Research topics, from the topics table.",
       "type": "array",
       "items": {
         "$ref": "#/$defs/Id",
@@ -653,7 +653,7 @@
       }
     },
     "Collaboration": {
-      "description": "两人之间的合著关系，由 scripts/collaborations.py 从 Semantic Scholar 的论文记录算出，不手工编辑。",
+      "description": "Two people's co-authorship, computed by scripts/collaborations.py from Semantic Scholar's paper records; never edited by hand.",
       "type": "object",
       "additionalProperties": false,
       "required": [
@@ -667,7 +667,7 @@
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(-[a-z0-9]+)*\\+[a-z0-9]+(-[a-z0-9]+)*$",
-          "description": "两人的 id 按字母序用 + 连接。"
+          "description": "The two people's ids in alphabetical order, joined with +."
         },
         "people": {
           "type": "array",
@@ -682,7 +682,7 @@
         "papers": {
           "type": "integer",
           "minimum": 1,
-          "description": "合著论文数。"
+          "description": "The number of papers they wrote together."
         },
         "first_year": {
           "type": "integer",

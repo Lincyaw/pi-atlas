@@ -3,6 +3,7 @@
 {"id": "aaas-fellow", "name": {"en": "AAAS Fellow", "zh": "美国科学促进会会士"}, "short": "AAAS Fellow", "kind": "society", "fellow": true, "tier": 2},
 {"id": "academia-europaea", "name": {"en": "Member of the Academia Europaea", "zh": "欧洲科学院院士"}, "short": "MAE", "kind": "academy", "fellow": false, "tier": 2},
 {"id": "academie-des-sciences", "name": {"en": "Member of the French Academy of Sciences", "zh": "法国科学院院士"}, "short": "Académie des sciences", "kind": "academy", "fellow": false, "tier": 3},
+{"id": "acm-distinguished-member", "name": {"zh": "ACM 杰出会员", "en": "ACM Distinguished Member", "mt": ["en"]}, "short": "ACM Distinguished Member", "kind": "society", "fellow": false, "tier": 1},
 {"id": "acm-fellow", "name": {"en": "ACM Fellow", "zh": "ACM 会士"}, "short": "ACM Fellow", "kind": "society", "fellow": true, "tier": 2},
 {"id": "amii-fellow", "name": {"en": "Amii Fellow", "zh": "Amii 研究员"}, "short": "Amii Fellow", "kind": "program", "fellow": true, "tier": 1},
 {"id": "ase-fellow", "name": {"en": "ASE Fellow", "zh": "ASE 会士"}, "short": "ASE Fellow", "kind": "society", "fellow": true, "tier": 1},

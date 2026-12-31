@@ -3,6 +3,7 @@
 {"id": "aalto-orbit", "name": {"en": "ORBIT: Optimization, ReliaBility, and Intelligence in sofTware"}, "focus": {"zh": "软件维护、可信程序修复与代码评估。", "en": "Software maintenance, trustworthy program repair, and code assessment.", "mt": ["en"]}, "url": "https://haoyetiancoder.github.io/team.html"},
 {"id": "aarhus-university-logic-and-semantics-group", "name": {"en": "Logic and Semantics Group"}, "focus": {"zh": "语义、分离逻辑及并发程序验证"}, "url": "https://logsem.github.io/"},
 {"id": "aist-agentic-ai", "name": {"zh": "Agentic AI 实验室"}},
+{"id": "aist-cctrg", "name": {"zh": "超分散信任研究组", "en": "Continuum Computing Trustworthiness Research Group", "mt": ["en"]}, "url": "https://www.ipri.aist.go.jp/cctrg/index.html"},
 {"id": "aiware-lab", "name": {"en": "AIware Lab"}, "url": "https://aiware-lero.github.io/", "focus": {"zh": "AI 系统的软件测试与分析，以及面向软件研发的 AI 工具评估、运行监测和故障定位。", "en": "Testing and analysis of AI-enabled systems, evaluation of AI tools for software development, runtime monitoring, and fault localization.", "mt": ["en"]}},
 {"id": "caltech-dolcit", "name": {"en": "Decision, Optimization, and Learning at Caltech (DOLCIT)"}, "url": "https://www.cms.caltech.edu/about/positions/the-dolcit-postdoctoral-fellowship-program"},
 {"id": "cambridge-rigorous-engineering-for-mainstream-systems", "name": {"en": "REMS (Rigorous Engineering for Mainstream Systems)"}, "focus": {"zh": "编程语言和系统架构语义、工业验证"}, "url": "https://www.cl.cam.ac.uk/~pes20/rems/"},
@@ -57,9 +58,11 @@
 {"id": "nus-test", "name": {"en": "Trustworthy Engineering of Software Technologies (TEST) Lab"}, "focus": {"zh": "数据库测试、软件正确性与可信系统"}, "url": "https://nus-test.github.io/"},
 {"id": "oxford-automated-verification-group", "name": {"en": "Oxford Automated Verification Group"}, "focus": {"zh": "概率模型检查、复杂系统安全与验证"}, "url": "https://www.cs.ox.ac.uk/activities/verification/"},
 {"id": "oxford-knowledge-systems-group", "name": {"en": "Oxford Knowledge Systems Group"}, "focus": {"zh": "形式逻辑、知识表示与可解释推理"}, "url": "https://www.cs.ox.ac.uk/isg/"},
+{"id": "penn-long-lab", "name": {"zh": "Long 研究组", "en": "Long Research Group", "mt": ["en"]}, "url": "https://www.med.upenn.edu/long-lab/"},
 {"id": "polyu-ant-ai-web3", "name": {"zh": "理大与蚂蚁数科 AI 和 Web3 联合实验室", "en": "PolyU and Ant Digital Technologies Joint Lab on AI and Web3", "mt": ["en"]}, "focus": {"zh": "可信 AI 智能体、区块链安全、隐私验证", "en": "Trustworthy AI agents, blockchain security and privacy verification", "mt": ["en"]}, "url": "https://www.polyu.edu.hk/publications/innovationdigest/issue/202509/engagement-partnership/polyu-and-ant-digital-technologies-establish-ai-and-web3-joint-lab"},
 {"id": "polyu-imcl", "name": {"en": "Internet and Mobile Computing Lab (IMCL)"}, "focus": {"zh": "云边协同、分布式系统和物联网"}, "url": "https://web.comp.polyu.edu.hk/labimcl/"},
 {"id": "postech-data-systems-lab", "name": {"en": "Data Systems Lab"}, "focus": {"zh": "数据系统、数据库、RAG 与代理系统"}, "url": "https://dslab.postech.ac.kr/"},
+{"id": "purdue-isc", "name": {"zh": "智能软件与系统中心", "en": "Intelligent Software & Systems Center", "mt": ["en"]}, "url": "https://engineering.purdue.edu/ISC/people"},
 {"id": "riken-computational-climate-science-research-team", "name": {"en": "RIKEN Computational Climate Science Research Team"}, "focus": {"zh": "科学计算软件规格、代码生成、验证与优化"}, "url": "https://www.r-ccs.riken.jp/en/research/labs/ccsrt/"},
 {"id": "riken-data-management-platform", "name": {"zh": "数据管理平台开发组", "en": "Data Management Platform Development Unit", "mt": ["en"]}, "url": "https://www.riken.jp/en/research/labs/r-ccs/ai_sci_plat/dmp_dev/index.html", "focus": {"zh": "科学计算的数据管理、实时数据处理与高性能计算工作流。", "en": "Data management, real-time processing and high-performance computing workflows for scientific research.", "mt": ["en"]}},
 {"id": "riken-materials-science-application-interface-platform-development-unit", "name": {"en": "Materials Science Application Interface Platform Development Unit"}, "focus": {"zh": "高性能科学软件组件的生成与工程"}, "url": "https://www.riken.jp/en/careers/researchers/20261113_1/index.html"},
@@ -77,5 +80,6 @@
 {"id": "ubc-infovis", "name": {"en": "UBC Information Visualization Group"}, "focus": {"zh": "可视化、视觉分析和以人为中心的设计。", "en": "Visualization, visual analytics, and human-centred design.", "mt": ["en"]}, "url": "https://www.cs.ubc.ca/people/tamara-munzner"},
 {"id": "unsw-trustworthy-systems", "name": {"en": "Trustworthy Systems Group"}, "focus": {"zh": "操作系统与系统软件的形式化验证。", "en": "Formal verification of operating systems and systems software.", "mt": ["en"]}, "url": "https://trustworthy.systems/"},
 {"id": "utokyo-computational-software-group", "name": {"en": "Computational Software Group"}, "focus": {"zh": "编程语言、运行时和开发工具"}, "url": "https://www.csg.ci.i.u-tokyo.ac.jp/"},
+{"id": "york-adaptive-software", "name": {"zh": "自适应软件研究实验室", "en": "Adaptive Software Research Lab", "mt": ["en"]}, "url": "https://marinlitoiu.info.yorku.ca/research/"},
 {"id": "york-robostar", "name": {"en": "RoboStar"}, "focus": {"zh": "机器人软件安全、验证与工程工具"}, "url": "https://robostar.cs.york.ac.uk/"}
 ]
